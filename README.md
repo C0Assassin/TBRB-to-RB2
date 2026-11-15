@@ -18,7 +18,7 @@ DTA and metadata information is successfully transferred over from TBRB's dta.
 
 Current song progress will be listed here on this splash page.
 
-## Songs Completed (22/74):
+## Songs Completed (23/74):
 
 *  A Hard Day's Night
 *  All You Need Is Love
