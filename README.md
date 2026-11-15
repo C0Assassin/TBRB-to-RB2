@@ -35,6 +35,7 @@ Current song progress will be listed here on this splash page.
 *  Her Majesty
 *  Here Comes The Sun
 *  Hey Bulldog
+*  I Am The Walrus
 *  I Me Mine
 *  Michelle
 *  Paperback Writer
