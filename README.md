@@ -18,8 +18,9 @@ DTA and metadata information is successfully transferred over from TBRB's dta.
 
 Current song progress will be listed here on this splash page.
 
-## Songs Completed (23/74):
+## Songs Completed (24/74):
 
+*  A Day In The Life
 *  A Hard Day's Night
 *  All You Need Is Love
 *  And Your Bird Can Sing
