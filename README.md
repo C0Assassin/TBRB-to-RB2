@@ -18,7 +18,7 @@ DTA and metadata information is successfully transferred over from TBRB's dta.
 
 Current song progress will be listed here on this splash page.
 
-## Songs Completed (24/74):
+## Songs Completed (25/74):
 
 *  A Day In The Life
 *  A Hard Day's Night
@@ -38,6 +38,7 @@ Current song progress will be listed here on this splash page.
 *  Hey Bulldog
 *  I Am The Walrus
 *  I Me Mine
+*  Lucy In The Sky With Diamonds
 *  Michelle
 *  Paperback Writer
 *  Sgt. Pepper's Lonely Hearts Club Band/With a Little Help from My Friends
