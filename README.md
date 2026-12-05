@@ -18,7 +18,7 @@ DTA and metadata information is successfully transferred over from TBRB's dta.
 
 Current song progress will be listed here on this splash page.
 
-## Songs Completed (25/74):
+## Songs Completed (26/74):
 
 *  A Day In The Life
 *  A Hard Day's Night
@@ -30,6 +30,7 @@ Current song progress will be listed here on this splash page.
 *  Can't Buy Me Love
 *  Come Together
 *  Day Tripper
+*  Dear Prudence
 *  Do You Want To Know A Secret
 *  Eight Days A Week
 *  Get Back
